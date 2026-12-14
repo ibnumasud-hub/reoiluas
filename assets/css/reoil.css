@@ -1,0 +1,238 @@
+.brand-link .brand-image {
+    width: 33px;
+    height: 33px;
+    max-height: 33px;
+    object-fit: contain;
+}
+
+.brand-link .brand-text {
+    font-weight: 600 !important;
+}
+
+.status-select {
+    min-width: 130px;
+    font-weight: 600;
+}
+
+.status-select.status-warning {
+    border-color: var(--bs-warning);
+}
+
+.status-select.status-info {
+    border-color: var(--bs-info);
+}
+
+.status-select.status-primary {
+    border-color: var(--bs-primary);
+}
+
+.status-select.status-success {
+    border-color: var(--bs-success);
+}
+
+.status-select.status-danger {
+    border-color: var(--bs-danger);
+}
+
+.status-summary .badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    min-width: 120px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.dashboard-summary {
+    display: flex !important;
+    flex-wrap: wrap;
+    align-items: stretch !important;
+    --bs-gutter-x: 12px;
+    --bs-gutter-y: 8px;
+    margin-bottom: 0;
+}
+
+.dashboard-summary > [class*="col-"] {
+    display: flex !important;
+    align-items: stretch !important;
+}
+
+.dashboard-summary .small-box {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    height: 180px !important;
+    min-height: 180px !important;
+    max-height: 180px !important;
+    margin-bottom: 8px !important;
+    box-sizing: border-box !important;
+}
+
+.dashboard-summary .small-box > .inner {
+    flex: 1 1 auto !important;
+    padding: 10px !important;
+    color: #ffffff !important;
+}
+
+.dashboard-summary .small-box > .inner p {
+    margin-bottom: 0 !important;
+}
+
+.dashboard-summary .small-box > .small-box-footer {
+    display: flex !important;
+    flex: 0 0 48px !important;
+    width: 100%;
+    height: 48px !important;
+    min-height: 48px !important;
+    max-height: 48px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    padding: 5px 8px !important;
+    line-height: 1.25 !important;
+    white-space: normal !important;
+    box-sizing: border-box !important;
+    color: #ffffff !important;
+}
+
+.application-flow .list-group-item {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+    padding: 12px 16px !important;
+}
+
+.application-flow .badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 120px !important;
+    min-width: 120px !important;
+    max-width: 120px !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    box-sizing: border-box !important;
+}
+
+.application-flow-text {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    line-height: 1.4 !important;
+}
+
+.status-table .status-cell .badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 120px !important;
+    width: 120px !important;
+    min-width: 120px !important;
+    max-width: 120px !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    box-sizing: border-box !important;
+}
+
+.status-steps {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.status-steps li {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    color: var(--bs-secondary-color);
+}
+
+.status-steps li::before {
+    content: "";
+    position: absolute;
+    top: 18px;
+    left: -50%;
+    width: 100%;
+    height: 3px;
+    background: var(--bs-border-color);
+    z-index: 0;
+}
+
+.status-steps li:first-child::before {
+    display: none;
+}
+
+.status-steps li.done::before,
+.status-steps li.current::before {
+    background: var(--bs-success);
+}
+
+.status-steps .dot {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-weight: 700;
+    background: var(--bs-body-bg);
+    border: 3px solid var(--bs-border-color);
+}
+
+.status-steps li.done .dot {
+    background: var(--bs-success);
+    border-color: var(--bs-success);
+    color: #fff;
+}
+
+.status-steps li.current .dot {
+    border-color: var(--bs-success);
+    color: var(--bs-success);
+}
+
+.status-steps li.current:last-child .dot {
+    background: var(--bs-success);
+    color: #fff;
+}
+
+.status-steps .label {
+    display: block;
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+.status-steps li.current .label,
+.status-steps li.done .label {
+    color: var(--bs-body-color);
+    font-weight: 600;
+}
+
+.reoil-warning-box .inner,
+.reoil-warning-box .inner h3,
+.reoil-warning-box .inner p,
+.reoil-warning-box .small-box-footer {
+    color: #ffffff !important;
+}
+
+.status-summary li[data-status="Dijadwalkan"] .badge,
+.status-summary li[data-status="Selesai"] .badge,
+.status-summary li[data-status="Ditolak"] .badge {
+    color: #000000 !important;
+}
+
+@media (max-width: 575.98px) {
+    .status-steps .label {
+        font-size: 11px;
+    }
+
+    .dashboard-summary .small-box {
+        height: 180px !important;
+        min-height: 180px !important;
+        max-height: 180px !important;
+    }
+}
