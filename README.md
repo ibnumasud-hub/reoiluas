@@ -9,7 +9,4 @@
 **Perhatian:** Import database akan membuat ulang tabel `admin`, `users`, `data_minyak`, dan `transaksi`.
 
 ### Login Demo
-Role	Username	Password
-Admin	admin		admin123
-User	warga1		warga123
-user	warga2		warga123
+Username: admin, Password:admin123 . user : Username: warga1, Password:warga123 . Username: warga2		Password:warga123
